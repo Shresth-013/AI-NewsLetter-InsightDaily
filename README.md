@@ -1,12 +1,7 @@
 <div align="center">
 _____           _       _     _     ____        _ _
- |_   _|         (_)     | |   | |   |  _ \      (_) |
-   | |  _ __  ___ _  __ _| |__ | |_  | |_) | __ _ _| |_   _
-   | | | '_ \/ __| |/ _` | '_ \| __| |  _ < / _` | | | | | |
-  _| |_| | | \__ \ | (_| | | | | |_  | |_) | (_| | | | |_| |
- |_____|_| |_|___/_|\__, |_| |_|\__| |____/ \__,_|_|_|\__, |
-                     __/ |                              __/ |
-                    |___/                              |___/
+🧠 Insight Daily
+Stay ahead. Every morning. Zero effort.
 
 ### 🧠 AI-Powered Personalized Newsletter SaaS
 **Stay ahead. Every morning. Zero effort.**
