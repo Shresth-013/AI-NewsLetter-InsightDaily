@@ -1,5 +1,4 @@
 <div align="center">
-_____           _       _     _     ____        _ _
 🧠 Insight Daily
 Stay ahead. Every morning. Zero effort.
 
